@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Image Display</string>
+    <string name="display_button_text">Display Image</string>
+    <string name="url_hint">Enter Image URL</string>
+</resources>

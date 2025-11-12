@@ -1,0 +1,339 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:2:1-24:12
+INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:2:1-24:12
+INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:2:1-24:12
+INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:2:1-24:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\adila\.gradle\caches\8.13\transforms\b53ef0e92bddcdd6ac14e4af0d1390ff\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\adila\.gradle\caches\8.13\transforms\97620cbe452905cd8536a8227901c077\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\adila\.gradle\caches\8.13\transforms\52fd21e7281dcd49853c36377dcdcaf1\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\adila\.gradle\caches\8.13\transforms\b67552d87c2d1e209e48563966928c07\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\7aad2d044d3f06db9b936e884c2b2443\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\adila\.gradle\caches\8.13\transforms\ab1147b9332c94b0b47a66ef94ddf53e\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\adila\.gradle\caches\8.13\transforms\f6fa855866c617e7b38f9fedaf473af0\transformed\activity-1.9.2\AndroidManifest.xml:17:1-22:12
+MERGED from [com.facebook.fresco:fresco:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\b43455d495b219ef5785584440c30748\transformed\fresco-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\adila\.gradle\caches\8.13\transforms\8e784150dd8b8828a1ba9b4b6e60acc7\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\9e6be328906511c447b93780ab791b1c\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\adila\.gradle\caches\8.13\transforms\3dff187d76df8e69e768e5f8712f6941\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\237af7af0cb84d3498245b8d799935e9\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\d9f07a6aa2f44e3799b91b6054b024a7\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\eca979e3682186f17df593aa3035ce76\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\faeca9f2f356b0a9937a9ba9c577e1fb\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\655205bcd370f569e5512e207e1a7dfc\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\76d6d2773d731ef225dd323bbfa6d750\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\19ede9ba0215ad71e71c2cdcf7618255\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\26d442ea2774e3bdb6d6fb3a3802a15c\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\102135e8c593547d627b3e41edb89d45\transformed\core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\b270a69305faeef755664499e70a5e85\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\c67410e59c2e1acd7a299919a57b1750\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\493c33b665a6c86ec7a80e86c456bb17\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\668cfaf2b98ce55280b4bb141a3a36b1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.facebook.fresco:soloader:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\99160459bbec82481769cd70ca30c1c7\transformed\soloader-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:drawee:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\d9ece38325f5aec0cdd4fef855d3ef00\transformed\drawee-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagefilters:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\b799abe5ec9ad20bdeb61f89ac3b56ad\transformed\nativeimagefilters-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-native:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\615f1c8b794ce057d8f820291303e842\transformed\memory-type-native-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-java:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\c06082bf4d49cc9af16fcbd36da83593\transformed\memory-type-java-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-native:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\843bb02885f53175a96cd5e8d391324a\transformed\imagepipeline-native-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\e3e537d1c2139ceb3265fe97533cd427\transformed\memory-type-ashmem-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\4f3b9e5a4896273357d8c1b0de57447e\transformed\imagepipeline-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\aed9da31d39a5d56ae32d483cc04fa3b\transformed\nativeimagetranscoder-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-base:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\39bedc8cf776c5c52f1e3f5440e2b5e7\transformed\imagepipeline-base-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:middleware:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\5327cea2bc493fbd6c4deae426247d8f\transformed\middleware-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:ui-common:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\90a0792a877f13899dba8514f3be5db5\transformed\ui-common-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:fbcore:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\c37a4355fdcd24b145c5d1ba7fd688de\transformed\fbcore-3.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\05c030855636e57186bcd7503fc8fcea\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\f997f0032c7a0a0565a8a7a7e786c545\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\e8a3cc1575428dfd3e7bae72e37544ff\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\091ebeae084eeeec7b1b952964dc9172\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\05323122d385cc13062c570fe3bb7faa\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\a4274ba3f490ec7e13766838b5ee102b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\162c26f4914afdb2a03750aa2ccf6e86\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\1c47f7fdd4317bb7742aba037020bb9f\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\b728619a5ab7756c6a0214432d7f988d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\275ee82cc08eca9a8089f925f562cbac\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\79f49a52f611413514d841cef6b25166\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\6330b663f6ded4910271ff3fa0dceb4d\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\521fe33de089373b6a39b9f81fe20710\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\adila\.gradle\caches\8.13\transforms\61bb58872e04c00aca5e90aa6881bc0e\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.soloader:soloader:0.10.5] C:\Users\adila\.gradle\caches\8.13\transforms\266e2c3500d0e2c47162272231592870\transformed\soloader-0.10.5\AndroidManifest.xml:2:1-17:12
+	package
+		INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:4:22-64
+application
+ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:6:5-22:19
+INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:6:5-22:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\adila\.gradle\caches\8.13\transforms\b53ef0e92bddcdd6ac14e4af0d1390ff\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\adila\.gradle\caches\8.13\transforms\b53ef0e92bddcdd6ac14e4af0d1390ff\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\adila\.gradle\caches\8.13\transforms\97620cbe452905cd8536a8227901c077\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\adila\.gradle\caches\8.13\transforms\97620cbe452905cd8536a8227901c077\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\a4274ba3f490ec7e13766838b5ee102b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\a4274ba3f490ec7e13766838b5ee102b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\b728619a5ab7756c6a0214432d7f988d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\b728619a5ab7756c6a0214432d7f988d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.facebook.soloader:soloader:0.10.5] C:\Users\adila\.gradle\caches\8.13\transforms\266e2c3500d0e2c47162272231592870\transformed\soloader-0.10.5\AndroidManifest.xml:11:5-15:19
+MERGED from [com.facebook.soloader:soloader:0.10.5] C:\Users\adila\.gradle\caches\8.13\transforms\266e2c3500d0e2c47162272231592870\transformed\soloader-0.10.5\AndroidManifest.xml:11:5-15:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:9:9-41
+	android:allowBackup
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:10:9-42
+activity#com.example.lab4.MainActivity
+ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:13:9-21:20
+	android:exported
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:15:13-36
+	android:name
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:14:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:16:13-20:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:17:17-69
+	android:name
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:17:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:19:17-77
+	android:name
+		ADDED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml:19:27-74
+uses-sdk
+INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\adila\.gradle\caches\8.13\transforms\b53ef0e92bddcdd6ac14e4af0d1390ff\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\adila\.gradle\caches\8.13\transforms\b53ef0e92bddcdd6ac14e4af0d1390ff\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\adila\.gradle\caches\8.13\transforms\97620cbe452905cd8536a8227901c077\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\adila\.gradle\caches\8.13\transforms\97620cbe452905cd8536a8227901c077\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\adila\.gradle\caches\8.13\transforms\52fd21e7281dcd49853c36377dcdcaf1\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\adila\.gradle\caches\8.13\transforms\52fd21e7281dcd49853c36377dcdcaf1\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\adila\.gradle\caches\8.13\transforms\b67552d87c2d1e209e48563966928c07\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\adila\.gradle\caches\8.13\transforms\b67552d87c2d1e209e48563966928c07\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\7aad2d044d3f06db9b936e884c2b2443\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\7aad2d044d3f06db9b936e884c2b2443\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\adila\.gradle\caches\8.13\transforms\ab1147b9332c94b0b47a66ef94ddf53e\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\adila\.gradle\caches\8.13\transforms\ab1147b9332c94b0b47a66ef94ddf53e\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\adila\.gradle\caches\8.13\transforms\f6fa855866c617e7b38f9fedaf473af0\transformed\activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] C:\Users\adila\.gradle\caches\8.13\transforms\f6fa855866c617e7b38f9fedaf473af0\transformed\activity-1.9.2\AndroidManifest.xml:20:5-44
+MERGED from [com.facebook.fresco:fresco:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\b43455d495b219ef5785584440c30748\transformed\fresco-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fresco:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\b43455d495b219ef5785584440c30748\transformed\fresco-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\adila\.gradle\caches\8.13\transforms\8e784150dd8b8828a1ba9b4b6e60acc7\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\adila\.gradle\caches\8.13\transforms\8e784150dd8b8828a1ba9b4b6e60acc7\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\9e6be328906511c447b93780ab791b1c\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\9e6be328906511c447b93780ab791b1c\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\adila\.gradle\caches\8.13\transforms\3dff187d76df8e69e768e5f8712f6941\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\adila\.gradle\caches\8.13\transforms\3dff187d76df8e69e768e5f8712f6941\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\237af7af0cb84d3498245b8d799935e9\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\237af7af0cb84d3498245b8d799935e9\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\d9f07a6aa2f44e3799b91b6054b024a7\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\d9f07a6aa2f44e3799b91b6054b024a7\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\eca979e3682186f17df593aa3035ce76\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\eca979e3682186f17df593aa3035ce76\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\faeca9f2f356b0a9937a9ba9c577e1fb\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\faeca9f2f356b0a9937a9ba9c577e1fb\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\655205bcd370f569e5512e207e1a7dfc\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\655205bcd370f569e5512e207e1a7dfc\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\76d6d2773d731ef225dd323bbfa6d750\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\76d6d2773d731ef225dd323bbfa6d750\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\19ede9ba0215ad71e71c2cdcf7618255\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\19ede9ba0215ad71e71c2cdcf7618255\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\26d442ea2774e3bdb6d6fb3a3802a15c\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\26d442ea2774e3bdb6d6fb3a3802a15c\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\102135e8c593547d627b3e41edb89d45\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\102135e8c593547d627b3e41edb89d45\transformed\core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\b270a69305faeef755664499e70a5e85\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\b270a69305faeef755664499e70a5e85\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\c67410e59c2e1acd7a299919a57b1750\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\c67410e59c2e1acd7a299919a57b1750\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\493c33b665a6c86ec7a80e86c456bb17\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\493c33b665a6c86ec7a80e86c456bb17\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\668cfaf2b98ce55280b4bb141a3a36b1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\668cfaf2b98ce55280b4bb141a3a36b1\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.facebook.fresco:soloader:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\99160459bbec82481769cd70ca30c1c7\transformed\soloader-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:soloader:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\99160459bbec82481769cd70ca30c1c7\transformed\soloader-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\d9ece38325f5aec0cdd4fef855d3ef00\transformed\drawee-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\d9ece38325f5aec0cdd4fef855d3ef00\transformed\drawee-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\b799abe5ec9ad20bdeb61f89ac3b56ad\transformed\nativeimagefilters-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\b799abe5ec9ad20bdeb61f89ac3b56ad\transformed\nativeimagefilters-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\615f1c8b794ce057d8f820291303e842\transformed\memory-type-native-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\615f1c8b794ce057d8f820291303e842\transformed\memory-type-native-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\c06082bf4d49cc9af16fcbd36da83593\transformed\memory-type-java-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\c06082bf4d49cc9af16fcbd36da83593\transformed\memory-type-java-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\843bb02885f53175a96cd5e8d391324a\transformed\imagepipeline-native-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\843bb02885f53175a96cd5e8d391324a\transformed\imagepipeline-native-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\e3e537d1c2139ceb3265fe97533cd427\transformed\memory-type-ashmem-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\e3e537d1c2139ceb3265fe97533cd427\transformed\memory-type-ashmem-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\4f3b9e5a4896273357d8c1b0de57447e\transformed\imagepipeline-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\4f3b9e5a4896273357d8c1b0de57447e\transformed\imagepipeline-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\aed9da31d39a5d56ae32d483cc04fa3b\transformed\nativeimagetranscoder-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\aed9da31d39a5d56ae32d483cc04fa3b\transformed\nativeimagetranscoder-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\39bedc8cf776c5c52f1e3f5440e2b5e7\transformed\imagepipeline-base-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\39bedc8cf776c5c52f1e3f5440e2b5e7\transformed\imagepipeline-base-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\5327cea2bc493fbd6c4deae426247d8f\transformed\middleware-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\5327cea2bc493fbd6c4deae426247d8f\transformed\middleware-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\90a0792a877f13899dba8514f3be5db5\transformed\ui-common-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\90a0792a877f13899dba8514f3be5db5\transformed\ui-common-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\c37a4355fdcd24b145c5d1ba7fd688de\transformed\fbcore-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\c37a4355fdcd24b145c5d1ba7fd688de\transformed\fbcore-3.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\05c030855636e57186bcd7503fc8fcea\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\05c030855636e57186bcd7503fc8fcea\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\f997f0032c7a0a0565a8a7a7e786c545\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\f997f0032c7a0a0565a8a7a7e786c545\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\e8a3cc1575428dfd3e7bae72e37544ff\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\adila\.gradle\caches\8.13\transforms\e8a3cc1575428dfd3e7bae72e37544ff\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\091ebeae084eeeec7b1b952964dc9172\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\091ebeae084eeeec7b1b952964dc9172\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\05323122d385cc13062c570fe3bb7faa\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\05323122d385cc13062c570fe3bb7faa\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\a4274ba3f490ec7e13766838b5ee102b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\a4274ba3f490ec7e13766838b5ee102b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\162c26f4914afdb2a03750aa2ccf6e86\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\162c26f4914afdb2a03750aa2ccf6e86\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\1c47f7fdd4317bb7742aba037020bb9f\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\1c47f7fdd4317bb7742aba037020bb9f\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\b728619a5ab7756c6a0214432d7f988d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\b728619a5ab7756c6a0214432d7f988d\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\275ee82cc08eca9a8089f925f562cbac\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\adila\.gradle\caches\8.13\transforms\275ee82cc08eca9a8089f925f562cbac\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\79f49a52f611413514d841cef6b25166\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\79f49a52f611413514d841cef6b25166\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\6330b663f6ded4910271ff3fa0dceb4d\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\6330b663f6ded4910271ff3fa0dceb4d\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\521fe33de089373b6a39b9f81fe20710\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\adila\.gradle\caches\8.13\transforms\521fe33de089373b6a39b9f81fe20710\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\adila\.gradle\caches\8.13\transforms\61bb58872e04c00aca5e90aa6881bc0e\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\adila\.gradle\caches\8.13\transforms\61bb58872e04c00aca5e90aa6881bc0e\transformed\annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.soloader:soloader:0.10.5] C:\Users\adila\.gradle\caches\8.13\transforms\266e2c3500d0e2c47162272231592870\transformed\soloader-0.10.5\AndroidManifest.xml:7:5-9:41
+MERGED from [com.facebook.soloader:soloader:0.10.5] C:\Users\adila\.gradle\caches\8.13\transforms\266e2c3500d0e2c47162272231592870\transformed\soloader-0.10.5\AndroidManifest.xml:7:5-9:41
+	android:targetSdkVersion
+		INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\adila\AndroidStudioProjects\lab4\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\a4274ba3f490ec7e13766838b5ee102b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\adila\.gradle\caches\8.13\transforms\a4274ba3f490ec7e13766838b5ee102b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\adila\.gradle\caches\8.13\transforms\be47032f08fcb6c3fce0e6aeefbfd54d\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\adila\.gradle\caches\8.13\transforms\5d7df01f427bdcc752144dbd4f6243ca\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.example.lab4.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.lab4.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\adila\.gradle\caches\8.13\transforms\2142e50ff84e956d1ee5ba247ae7a2dd\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\adila\.gradle\caches\8.13\transforms\a7208e3bc45a1397ccb6677210e711d2\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+meta-data#com.facebook.soloader.enabled
+ADDED from [com.facebook.soloader:soloader:0.10.5] C:\Users\adila\.gradle\caches\8.13\transforms\266e2c3500d0e2c47162272231592870\transformed\soloader-0.10.5\AndroidManifest.xml:12:9-14:37
+	android:value
+		ADDED from [com.facebook.soloader:soloader:0.10.5] C:\Users\adila\.gradle\caches\8.13\transforms\266e2c3500d0e2c47162272231592870\transformed\soloader-0.10.5\AndroidManifest.xml:14:13-34
+	android:name
+		ADDED from [com.facebook.soloader:soloader:0.10.5] C:\Users\adila\.gradle\caches\8.13\transforms\266e2c3500d0e2c47162272231592870\transformed\soloader-0.10.5\AndroidManifest.xml:13:13-57
